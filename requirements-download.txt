@@ -1,0 +1,7 @@
+# Minimal deps for scripts/download_*.py (HTML -> Markdown only).
+# Use requirements.txt instead if you're also running the Discord bot
+# or scraper/build_db.py (adds discord.py, fastembed, numpy).
+httpx>=0.27
+trafilatura>=1.12
+beautifulsoup4>=4.12
+lxml>=5.2
